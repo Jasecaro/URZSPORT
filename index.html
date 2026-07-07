@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URZ Sport | Material Didáctico y Psicomotricidad Infantil</title>
+    
+    <meta name="description" content="Fabricación y Venta de Piscinas de Pelotas, Plazas Blandas, Artículos Terapéuticos, Colchonetas Deportivas y otros. Diseños a medida. Envíos a todo Chile.">
+    <meta name="keywords" content="urz sport, urz sport chile, piscinas de pelotas, psicomotricidad, plazas blandas, estimulacion temprana, colchonetas deportivas, terapia ocupacional, pikler chile">
+    <meta name="author" content="URZ Sport">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.urzsport.cl/">
+    <meta property="og:title" content="URZ Sport | Material Didáctico y Psicomotricidad Infantil">
+    <meta property="og:description" content="Fabricación y Venta de Piscinas de Pelotas, Plazas Blandas, Artículos Terapéuticos, Colchonetas Deportivas y otros. Diseños a medida. Envíos a todo Chile.">
+    <meta property="og:image" content="assets/modulo_espuma_3p.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Capriola&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-track">
+            <span>🎉 ANIVERSARIO URZ SPORT: 20% DE DESCUENTO EN PRODUCTOS DE PSICOMOTRICIDAD Y VESTIBULADORES</span>
+            <span class="separator">•</span>
+            <span>🇨🇱 ENVÍOS A TODO CHILE VÍA STARKEN Y CHILEXPRESS</span>
+            <span class="separator">•</span>
+            <span>🛠️ FABRICAMOS EN MEDIDAS Y COLORES PERSONALIZADOS</span>
+            <span class="separator">•</span>
+            <span>🎉 ANIVERSARIO URZ SPORT: 20% DE DESCUENTO EN PRODUCTOS DE PSICOMOTRICIDAD Y VESTIBULADORES</span>
+        </div>
+    </div>
+
+    <!-- Header / Navigation Bar -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle-btn" aria-label="Abrir menú" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+
+            <!-- Brand Logo -->
+            <a href="#" class="brand-logo" id="logoLink">
+                <img src="assets/urz_logo.png" alt="URZ Sport Logo" style="height: 52px; object-fit: contain; padding: 2px 0;">
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <button class="close-menu-btn" id="closeMenuBtn">&times; Cerrar Menú</button>
+                <ul>
+                    <li><a href="#" class="nav-link active" data-target="home">Inicio</a></li>
+                    <li><a href="#catalogo" class="nav-link" data-target="catalogo">Productos</a></li>
+                    <li><a href="#cotizador" class="nav-link highlight" data-target="cotizador"><i class="fa-solid fa-compass-drafting"></i> Cotizador a Medida</a></li>
+                    <li><a href="#quienes-somos" class="nav-link" data-target="quienes-somos">Nosotros</a></li>
+                    <li><a href="#contacto" class="nav-link" data-target="contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+                <div class="search-container">
+                    <button class="action-btn search-trigger" id="searchTriggerBtn" aria-label="Buscar">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                    <div class="search-dropdown-box" id="searchDropdown">
+                        <input type="text" placeholder="Buscar productos..." id="headerSearchInput">
+                        <button id="headerSearchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    </div>
+                </div>
+                <button class="action-btn" id="pdfCatalogBtn" aria-label="Descargar Catálogo PDF" title="Descargar Catálogo PDF" style="margin-right: 8px; color: var(--color-red);">
+                    <i class="fa-solid fa-file-pdf"></i>
+                </button>
+                
+                <button class="action-btn cart-trigger" id="cartTriggerBtn" aria-label="Lista de Cotización">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    <span class="cart-badge" id="cartCountBadge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Hero & Slider Section -->
+        <section class="hero-section">
+            <div class="hero-bg-gradient"></div>
+            <div class="hero-container">
+                <div class="hero-text-content">
+                    <span class="hero-tag">Fabricación 100% Chilena</span>
+                    <h2 class="hero-title">Espacios Seguros para Crear, Jugar y Aprender</h2>
+                    <p class="hero-lead">Diseñamos y fabricamos piscinas de pelotas, módulos de psicomotricidad y colchonetas de alta resistencia para jardines infantiles, centros terapéuticos y el hogar.</p>
+                    <div class="hero-cta-group">
+                        <a href="#catalogo" class="btn btn-primary btn-lg">Explorar Catálogo</a>
+                        <a href="#cotizador" class="btn btn-outline btn-lg">Cotiza a Medida</a>
+                    </div>
+                </div>
+                <div class="hero-visual-card">
+                    <div class="hero-showcase-carousel">
+                        <img src="assets/modulo_espuma_3p.png" alt="Módulo de Espuma URZ Sport" class="carousel-img active">
+                        <img src="assets/piscina_pelotas.png" alt="Piscina de Pelotas URZ Sport" class="carousel-img">
+                        <img src="assets/vestibulador_flexor.png" alt="Vestibulador para Terapia" class="carousel-img">
+                    </div>
+                    <div class="carousel-indicators">
+                        <span class="indicator active" data-index="0"></span>
+                        <span class="indicator" data-index="1"></span>
+                        <span class="indicator" data-index="2"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Value Proposition -->
+        <section class="value-props">
+            <div class="container">
+                <div class="props-grid">
+                    <div class="prop-card">
+                        <div class="prop-icon color-1">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <h3>Diseño Ergonómico</h3>
+                        <p>Pensado especialmente para la estimulación temprana y la integración sensorial infantil.</p>
+                    </div>
+                    <div class="prop-card">
+                        <div class="prop-icon color-2">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3>Seguro y No Tóxico</h3>
+                        <p>Materiales premium libres de ftalatos, lavables, con costuras reforzadas e impermeables.</p>
+                    </div>
+                    <div class="prop-card">
+                        <div class="prop-icon color-3">
+                            <i class="fa-solid fa-truck-ramp-box"></i>
+                        </div>
+                        <h3>Envíos a todo Chile</h3>
+                        <p>Empacamos con cuidado y enviamos a regiones con tarifas convenientes.</p>
+                    </div>
+                    <div class="prop-card">
+                        <div class="prop-icon color-4">
+                            <i class="fa-solid fa-hammer"></i>
+                        </div>
+                        <h3>Medidas Especiales</h3>
+                        <p>Si lo sueñas, lo fabricamos. Ajustamos dimensiones y densidades a tu proyecto.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Catalog Section -->
+        <section class="catalog-section" id="catalogo">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Nuestros Productos</span>
+                    <h2 class="section-title">Materiales Didácticos Destacados</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Catalog Toolbar: Filters & Sort -->
+                <div class="catalog-toolbar">
+                    <div class="category-filters-scroll">
+                        <div class="category-filters" id="categoryFiltersContainer">
+                            <button class="filter-btn active" data-category="all">Todos</button>
+                            <button class="filter-btn" data-category="psicomotricidad">Psicomotricidad</button>
+                            <button class="filter-btn" data-category="terapeutico">Terapéutico</button>
+                            <button class="filter-btn" data-category="madera">Línea Madera</button>
+                            <button class="filter-btn" data-category="colchonetas">Colchonetas & Protecciones</button>
+                        </div>
+                    </div>
+
+                    <div class="toolbar-search-sort">
+                        <div class="search-box">
+                            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                            <input type="text" id="catalogSearchInput" placeholder="Buscar en catálogo...">
+                        </div>
+                        <div class="sort-box">
+                            <label for="catalogSort">Ordenar por:</label>
+                            <select id="catalogSort">
+                                <option value="default">Relevancia</option>
+                                <option value="price-asc">Precio: Menor a Mayor</option>
+                                <option value="price-desc">Precio: Mayor a Menor</option>
+                                <option value="discount">Mayor Descuento</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="product-grid" id="productGrid">
+                    <!-- Products will be dynamically generated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Cotizador Especial Interactivos (3D Visualizer Mockup) -->
+        <section class="cotizador-section" id="cotizador">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">A Medida</span>
+                    <h2 class="section-title">Cotiza tu Módulo a Medida</h2>
+                    <p class="section-description">Diseña tu colchoneta, piscina de pelotas o bloque de espuma. Ajusta las dimensiones en tiempo real y obtén un presupuesto de inmediato.</p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="cotizador-container">
+                    <!-- Controls Column -->
+                    <div class="cotizador-controls-panel">
+                        <form id="cotizadorForm">
+                            <div class="form-group-custom">
+                                <label class="control-label"><span class="step-num">1</span> Selecciona la Forma</label>
+                                <div class="shape-selector">
+                                    <label class="shape-option active">
+                                        <input type="radio" name="moduleShape" value="cuboid" checked>
+                                        <i class="fa-solid fa-cubes shape-icon"></i>
+                                        <span>Cubo/Bloque</span>
+                                    </label>
+                                    <label class="shape-option">
+                                        <input type="radio" name="moduleShape" value="wedge">
+                                        <i class="fa-solid fa-chart-area shape-icon"></i>
+                                        <span>Rampa/Cuña</span>
+                                    </label>
+                                    <label class="shape-option">
+                                        <input type="radio" name="moduleShape" value="cylinder">
+                                        <i class="fa-solid fa-database shape-icon"></i>
+                                        <span>Cilindro</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-group-custom">
+                                <label class="control-label"><span class="step-num">2</span> Dimensiones (cm)</label>
+                                
+                                <div class="range-control-group">
+                                    <div class="range-header">
+                                        <span>Largo (L)</span>
+                                        <span class="range-val" id="lengthVal">100 cm</span>
+                                    </div>
+                                    <input type="range" id="lengthRange" min="20" max="200" step="5" value="100">
+                                </div>
+
+                                <div class="range-control-group" id="widthControlGroup">
+                                    <div class="range-header">
+                                        <span>Ancho (W)</span>
+                                        <span class="range-val" id="widthVal">50 cm</span>
+                                    </div>
+                                    <input type="range" id="widthRange" min="20" max="150" step="5" value="50">
+                                </div>
+
+                                <div class="range-control-group">
+                                    <div class="range-header">
+                                        <span>Alto / Diámetro (H)</span>
+                                        <span class="range-val" id="heightVal">30 cm</span>
+                                    </div>
+                                    <input type="range" id="heightRange" min="10" max="100" step="5" value="30">
+                                </div>
+                            </div>
+
+                            <div class="form-group-custom">
+                                <label class="control-label"><span class="step-num">3</span> Materiales y Relleno</label>
+                                
+                                <div class="select-group">
+                                    <label for="densitySelect">Densidad de la Espuma:</label>
+                                    <select id="densitySelect">
+                                        <option value="21" data-factor="1.0">Estándar (21 kg/m³) - Juegos suaves</option>
+                                        <option value="25" data-factor="1.25">Alta Densidad (25 kg/m³) - Terapia/Deporte</option>
+                                        <option value="30" data-factor="1.5">Súper Firme (30 kg/m³) - Profesional</option>
+                                    </select>
+                                </div>
+
+                                <div class="select-group">
+                                    <label for="fabricSelect">Tipo de Cubierta:</label>
+                                    <select id="fabricSelect">
+                                        <option value="pvc" data-factor="1.0">Tela PVC Impermeable (Tradicional)</option>
+                                        <option value="pu" data-factor="1.3">Cuero PU Premium (Colores Pastel / Textura Suave)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group-custom">
+                                <label class="control-label"><span class="step-num">4</span> Color Principal</label>
+                                <div class="color-picker-grid">
+                                    <button type="button" class="color-dot active" style="background-color: #ff5b5b;" data-color="#ff5b5b" data-name="Rojo"></button>
+                                    <button type="button" class="color-dot" style="background-color: #4a90e2;" data-color="#4a90e2" data-name="Azul"></button>
+                                    <button type="button" class="color-dot" style="background-color: #ffd15c;" data-color="#ffd15c" data-name="Amarillo"></button>
+                                    <button type="button" class="color-dot" style="background-color: #55c57a;" data-color="#55c57a" data-name="Verde Menta"></button>
+                                    <button type="button" class="color-dot" style="background-color: #ffa07a;" data-color="#ffa07a" data-name="Salmón"></button>
+                                    <button type="button" class="color-dot" style="background-color: #b19ffb;" data-color="#b19ffb" data-name="Lila Pastel"></button>
+                                    <button type="button" class="color-dot" style="background-color: #8ce1db;" data-color="#8ce1db" data-name="Turquesa"></button>
+                                    <button type="button" class="color-dot" style="background-color: #f7cac9;" data-color="#f7cac9" data-name="Rosa Pastel"></button>
+                                </div>
+                                <input type="hidden" id="selectedColorHex" value="#ff5b5b">
+                                <input type="hidden" id="selectedColorName" value="Rojo">
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Live 3D Visualizer & Pricing Panel -->
+                    <div class="cotizador-preview-panel">
+                        <div class="visualizer-3d-box">
+                            <div class="visualizer-instructions">
+                                <i class="fa-solid fa-arrows-spin"></i> Gira y ajusta con los controles
+                            </div>
+                            
+                            <!-- 3D Viewport -->
+                            <div class="scene-3d">
+                                <div class="object-3d cuboid" id="object3D">
+                                    <div class="face front"></div>
+                                    <div class="face back"></div>
+                                    <div class="face left"></div>
+                                    <div class="face right"></div>
+                                    <div class="face top"></div>
+                                    <div class="face bottom"></div>
+                                </div>
+                            </div>
+
+                            <!-- Dimensions overlays in UI -->
+                            <div class="dim-label length-label">L: <span id="labelL">100</span>cm</div>
+                            <div class="dim-label width-label" id="labelWidthContainer">W: <span id="labelW">50</span>cm</div>
+                            <div class="dim-label height-label">H: <span id="labelH">30</span>cm</div>
+                        </div>
+
+                        <div class="pricing-summary-card">
+                            <h3>Presupuesto Estimado</h3>
+                            <div class="price-box">
+                                <span class="currency">$</span>
+                                <span class="amount" id="estimatedPrice">45.000</span>
+                                <span class="decimals">CLP</span>
+                            </div>
+                            <ul class="spec-list">
+                                <li><strong>Forma:</strong> <span id="summaryShape">Cubo/Bloque</span></li>
+                                <li><strong>Medidas:</strong> <span id="summarySize">100 x 50 x 30 cm</span></li>
+                                <li><strong>Volumen:</strong> <span id="summaryVolume">150 Litros</span></li>
+                                <li><strong>Espuma:</strong> <span id="summaryDensity">Estándar 21 kg/m³</span></li>
+                                <li><strong>Funda:</strong> <span id="summaryFabric">PVC Impermeable</span></li>
+                                <li><strong>Color:</strong> <span id="summaryColor">Rojo</span></li>
+                            </ul>
+                            
+                            <div class="action-buttons-group">
+                                <button type="button" class="btn btn-secondary btn-block" id="addQuoteToCartBtn">
+                                    <i class="fa-solid fa-clipboard-list"></i> Agregar a Cotización
+                                </button>
+                                <button type="button" class="btn btn-primary btn-block" id="whatsappQuoteBtn">
+                                    <i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp
+                                </button>
+                            </div>
+                            <span class="price-disclaimer">* Los valores son de referencia y pueden variar según costos de despacho y disponibilidad de materiales.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us section (Storytelling) -->
+        <section class="about-section" id="quienes-somos">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <span class="about-tag">Nuestra Historia</span>
+                        <h2>Tradición Artesanal y Dedicación desde 1950</h2>
+                        <p class="about-description">URZ Sport nació hace unos 5 años, pero el verdadero origen se remonta a 1950 con nuestros abuelos moldeando y fabricando balones de fútbol cosidos a mano. Esa pasión familiar por crear con dedicación y entregar alta durabilidad se ha transmitido por tres generaciones.</p>
+                        <p class="about-description">Hoy, combinamos esa manufactura artesanal con materiales modernos de máxima seguridad para crear colchonetas, vestibuladores y plazas blandas para salas de estimulación temprana e integración sensorial en todo Chile.</p>
+                        
+                        <div class="stats-row">
+                            <div class="stat-item">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label">Años como URZ Sport</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Fabricación Propia</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">1k+</span>
+                                <span class="stat-label">Clientes Felices</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="collage-container">
+                            <div class="collage-item main-img">
+                                <img src="assets/modulo_espuma_3p.png" alt="Taller URZ Sport">
+                            </div>
+                            <div class="collage-item sub-img">
+                                <img src="assets/triangulo_pikler.png" alt="Diseños en madera Pikler">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Maps Section -->
+        <section class="contact-section" id="contacto">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">¿Dudas o pedidos?</span>
+                    <h2 class="section-title">Contáctanos Hoy Mismo</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information Column -->
+                    <div class="contact-info-panel">
+                        <h3>Información de Contacto</h3>
+                        <p>No dudes en escribirnos por cualquier consulta o si necesitas soporte para elegir el material adecuado para tu proyecto escolar, clínico o del hogar.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                                <div class="detail-text">
+                                    <span>Llámanos / WhatsApp</span>
+                                    <a href="tel:+56999893767">+56 9 9989 3767</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-text">
+                                    <span>Escríbenos</span>
+                                    <a href="mailto:urzsport@gmail.com">urzsport@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="icon-box"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <div class="detail-text">
+                                    <span>Visítanos (Previa Coordinación)</span>
+                                    <a href="https://maps.google.com/?q=Canal de Suez 568, La Cisterna" target="_blank">Canal de Suez 568, La Cisterna, Santiago</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini map container -->
+                        <div class="map-container-mock">
+                            <!-- Visual placeholder representing a premium interactive map design -->
+                            <div class="map-overlay">
+                                <i class="fa-solid fa-location-dot map-marker-icon animate-bounce"></i>
+                                <span>Canal de Suez 568, La Cisterna</span>
+                                <a href="https://maps.google.com/?q=Canal de Suez 568, La Cisterna" target="_blank" class="btn btn-sm btn-primary">Abrir en Google Maps</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Column -->
+                    <div class="contact-form-panel">
+                        <h3>Envíanos un Mensaje</h3>
+                        <form id="contactUsForm">
+                            <div class="form-row">
+                                <div class="form-field">
+                                    <label for="contactName">Nombre completo</label>
+                                    <input type="text" id="contactName" placeholder="Tu nombre" required>
+                                </div>
+                                <div class="form-field">
+                                    <label for="contactPhone">Teléfono</label>
+                                    <input type="tel" id="contactPhone" placeholder="+56 9 1234 5678" required>
+                                </div>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="contactEmail">Correo electrónico</label>
+                                <input type="email" id="contactEmail" placeholder="correo@ejemplo.com" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="contactMsgSubject">Asunto</label>
+                                <select id="contactMsgSubject">
+                                    <option value="consulta">Consulta General</option>
+                                    <option value="cotizacion">Cotización Módulos a Medida</option>
+                                    <option value="jardin">Plaza Blanda / Jardín Infantil</option>
+                                    <option value="despacho">Estado de Despacho</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="contactMessage">Mensaje / Requerimientos</label>
+                                <textarea id="contactMessage" rows="5" placeholder="Escribe aquí los detalles de tu consulta..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-secondary btn-block">Enviar Formulario</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating Utilities -->
+    <!-- WhatsApp Chat Floating Widget -->
+    <div class="floating-chat-whatsapp" id="whatsappFloatingWidget">
+        <div class="chat-popover" id="chatPopover">
+            <div class="popover-header">
+                <img src="assets/modulo_espuma_3p.png" alt="Avatar URZ Sport" class="avatar-img">
+                <div class="avatar-info">
+                    <h4>URZ Sport</h4>
+                    <span>En línea</span>
+                </div>
+            </div>
+            <div class="popover-body">
+                <p>¡Hola! 👋 ¿Tienes alguna duda con las medidas de tu módulo de espuma o quieres realizar un pedido? Escríbenos.</p>
+            </div>
+            <div class="popover-footer">
+                <a href="https://api.whatsapp.com/send?phone=56999893767&text=Hola,%20quisiera%20hacer%20una%20consulta%20sobre%20sus%20productos." target="_blank" class="chat-send-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Iniciar Chat
+                </a>
+            </div>
+        </div>
+        <button class="whatsapp-btn" id="whatsappBtnTrigger" aria-label="Abrir chat de WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="ping-badge"></span>
+        </button>
+    </div>
+
+    <!-- Slide-out Shopping Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <h3>Lista de Cotización</h3>
+            <button class="close-drawer-btn" id="closeCartBtn">&times;</button>
+        </div>
+
+        <div class="drawer-body" id="cartItemsContainer">
+            <!-- Dynamic Cart Items list will render here -->
+            <div class="empty-cart-view">
+                <i class="fa-solid fa-clipboard-list"></i>
+                <p>Tu lista de cotización está vacía</p>
+                <a href="#catalogo" class="btn btn-outline" id="cartStartShoppingBtn">Ver Productos</a>
+            </div>
+        </div>
+
+        <div class="drawer-footer" id="cartDrawerFooter">
+            <div class="cart-summary-line">
+                <span>Subtotal:</span>
+                <span id="cartSubtotalPrice">$0</span>
+            </div>
+            <div class="cart-summary-line discount">
+                <span>Descuento (20% en Psicomotricidad):</span>
+                <span id="cartDiscountPrice">-$0</span>
+            </div>
+            <div class="cart-summary-line total">
+                <span>Total Estimado:</span>
+                <span id="cartTotalPrice">$0</span>
+            </div>
+            <button class="btn btn-primary btn-block checkout-btn" id="openCheckoutModalBtn">Solicitar Presupuesto</button>
+        </div>
+    </aside>
+
+    <!-- Product Detail Modal Popup -->
+    <div class="modal-backdrop" id="productDetailModal">
+        <div class="modal-dialog-box">
+            <button class="close-modal-btn" id="closeDetailModalBtn">&times;</button>
+            <div class="modal-body-layout" id="detailModalBody">
+                <!-- Filled dynamically by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal Simulation -->
+    <div class="modal-backdrop" id="checkoutModal">
+        <div class="modal-dialog-box checkout-dialog">
+            <button class="close-modal-btn" id="closeCheckoutModalBtn">&times;</button>
+            <div class="checkout-layout">
+                <!-- Shipping & Client Form -->
+                <div class="checkout-details-form">
+                    <h2>Detalles del Cliente y Cotización</h2>
+                    <form id="checkoutForm">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="checkoutName">Nombre completo</label>
+                                <input type="text" id="checkoutName" placeholder="Juan Pérez" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="checkoutPhone">WhatsApp de contacto</label>
+                                <input type="tel" id="checkoutPhone" placeholder="+56 9 1234 5678" required>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="checkoutEmail">Correo electrónico</label>
+                            <input type="email" id="checkoutEmail" placeholder="juan.perez@ejemplo.com" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="shippingMethod">Método de Entrega / Despacho</label>
+                            <select id="shippingMethod" required>
+                                <option value="pickup" data-cost="0">Retiro en Taller (La Cisterna) - $0</option>
+                                <option value="santiago" data-cost="4990">Despacho Domicilio Santiago Urbano - $4.990</option>
+                                <option value="starken" data-cost="0">Por pagar regiones Starken (Costo aproximado) - $0</option>
+                                <option value="chilexpress" data-cost="0">Por pagar regiones Chilexpress (Costo aproximado) - $0</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field" id="shippingAddressField">
+                            <label for="checkoutAddress">Dirección de Despacho</label>
+                            <input type="text" id="checkoutAddress" placeholder="Calle Falsa 123, Depto 402, Comuna">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="checkoutNotes">Notas adicionales / Variante de color preferida</label>
+                            <textarea id="checkoutNotes" rows="2" placeholder="Por ejemplo: Prefiero el set psicomotor en tonos pastel (Lila, Celeste y Rosa)..."></textarea>
+                        </div>
+
+                        <div class="payment-method-mock">
+                            <h4>Confirmación y Envío</h4>
+                            <p class="description">Al enviar esta solicitud, se le enviará una copia detallada a URZ Sport vía WhatsApp. Nos pondremos en contacto contigo para coordinar el stock, tiempos de fabricación y despacho.</p>
+                            <div class="payment-logo">
+                                <span>Se abrirá WhatsApp para enviar tu cotización</span>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Checkout Summary Card -->
+                <div class="checkout-summary-panel">
+                    <h2>Resumen de Cotización</h2>
+                    <div class="checkout-items-list" id="checkoutItemsList">
+                        <!-- Filled by JS -->
+                    </div>
+                    
+                    <div class="summary-breakdown">
+                        <div class="summary-row">
+                            <span>Subtotal Productos:</span>
+                            <span id="checkoutSubtotalPrice">$0</span>
+                        </div>
+                        <div class="summary-row discount">
+                            <span>Descuentos Aplicados:</span>
+                            <span id="checkoutDiscountPrice">-$0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Costo de Despacho:</span>
+                            <span id="checkoutShippingPrice">$0</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Monto Total Referencial:</span>
+                            <span id="checkoutTotalPrice">$0</span>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-block checkout-submit-btn" id="submitOrderBtn">
+                        <i class="fa-brands fa-whatsapp"></i> Enviar Cotización por WhatsApp
+                    </button>
+                    <p class="terms-disclaimer">Al presionar el botón se abrirá WhatsApp con el resumen listo de tu cotización para que un ejecutivo de URZ Sport coordine la entrega o fabricación de tus productos.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Thank You Modal -->
+    <div class="modal-backdrop" id="thankYouModal">
+        <div class="modal-dialog-box thank-you-dialog">
+            <div class="success-icon-box">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>¡Pedido Preparado con Éxito!</h2>
+            <p>Se ha generado el resumen del pedido en tu WhatsApp. Haz clic en el botón de abajo para enviar el mensaje y coordinar la transferencia.</p>
+            <a href="#" target="_blank" class="btn btn-primary" id="thankYouWhatsappBtn">
+                <i class="fa-brands fa-whatsapp"></i> Enviar Mensaje de WhatsApp
+            </a>
+            <button class="btn btn-outline" id="thankYouCloseBtn">Cerrar y Volver a la Tienda</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer">
+        <div class="footer-top">
+            <div class="container footer-grid">
+                <!-- Company Info -->
+                <div class="footer-col col-brand">
+                    <a href="#" class="brand-logo footer-logo" style="background-color: var(--bg-white); padding: 8px 16px; border-radius: var(--radius-md); max-width: max-content; display: block; margin-bottom: 20px;">
+                        <img src="assets/urz_logo.png" alt="URZ Sport Logo" style="height: 48px; object-fit: contain;">
+                    </a>
+                    <p>Fabricación nacional de módulos de espuma, plazas blandas y colchonetas de estimulación. Llevamos diversión y seguridad a salas de clases y hogares de todo Chile.</p>
+                    <div class="footer-social-links">
+                        <a href="https://www.instagram.com/urzsport/?hl=es-la" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/urzsport" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/channel/UCsShL5Sy7p_5x2-PR5hW7RA/videos?view=0u0026sort=ddu0026shelf_id=0" target="_blank" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="footer-col">
+                    <h4>Categorías</h4>
+                    <ul class="footer-links">
+                        <li><a href="#catalogo" data-category="psicomotricidad">Psicomotricidad</a></li>
+                        <li><a href="#catalogo" data-category="terapeutico">Línea Terapéutica</a></li>
+                        <li><a href="#catalogo" data-category="madera">Material Pikler</a></li>
+                        <li><a href="#catalogo" data-category="colchonetas">Colchonetas Deportivas</a></li>
+                        <li><a href="#cotizador">Bloques a Medida</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal Information -->
+                <div class="footer-col">
+                    <h4>Información</h4>
+                    <ul class="footer-links">
+                        <li><a href="#quienes-somos">¿Quiénes Somos?</a></li>
+                        <li><a href="#contacto">Contacto y Ubicación</a></li>
+                        <li><a href="#">Condiciones Generales</a></li>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                        <li><a href="https://drive.google.com/file/d/1n35LPtavsjXF58NjW6XCf8PjbZdgZk7n/view" target="_blank">Ver Catálogo Completo (PDF)</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Subscription -->
+                <div class="footer-col col-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Suscríbete para enterarte de ofertas especiales, descuentos aniversario y lanzamientos de nuevos módulos.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Tu correo electrónico" required id="newsletterEmail">
+                        <button type="submit" class="btn btn-primary">Suscribir</button>
+                    </form>
+                    <div id="newsletterSuccess" class="newsletter-success-msg">
+                        <i class="fa-solid fa-circle-check"></i> ¡Suscrito con éxito! Gracias por tu interés.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <span class="copyright">URZ Sport © 2026. Todos los derechos reservados. | <a href="admin.html" style="color: var(--text-light); text-decoration: none; font-weight: 500;">Administración</a></span>
+                <span class="credit">Inspirado en URZ Sport Chile. Fabricado con amor para el desarrollo infantil.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PDF Catalog Generator -->
+    <script src="pdf_generator.js?v=6"></script>
+
+    <!-- Application Script -->
+    <script src="products.js?v=10"></script>
+    <script src="app.js?v=10"></script>
+</body>
+</html>
